@@ -1,0 +1,270 @@
+Xây dựng PSES theo cấu hình: AI=other; Repository=github; Automation=balanced. Hãy bắt đầu Phase 1, tạo đầy đủ cấu trúc repository, nội dung các file, template và hướng dẫn triển khai bằng Codex trên Windows. Ưu tiên 0 đồng, ít dung lượng, không cần Docker.
+
+Tôi sẽ triển khai PSES Core V1.0 – Phase 1 theo cấu hình đã chốt:
+
+AI: trung lập, không phụ thuộc OpenAI, Anthropic, Google hay nhà cung cấp nào.
+
+Repository: GitHub là nguồn lưu trữ chính thức.
+
+Automation: AI được tự thực hiện các công việc thông thường; bạn duyệt những thay đổi quan trọng và mọi lần phát hành production.
+
+Chi phí: 0 đồng, không cần API riêng, không cần Docker.
+
+Môi trường: Windows, ưu tiên Codex và giao diện đồ họa; chỉ dùng terminal khi thực sự cần.
+
+Tôi sẽ chuẩn bị một repository có nội dung thực tế, không chỉ là bộ khung thư mục. Bao gồm chính sách phát triển, quy tắc AI, bảo mật, Git, quản lý thay đổi, tài liệu kỹ thuật, checklist và hướng dẫn triển khai.
+
+Một quyết định kiến trúc quan trọng: PSES sẽ dùng Markdown và các định dạng phổ biến làm nền tảng. Không dùng định dạng độc quyền của bất kỳ AI nào. Nhờ vậy, sau này có thể dùng cùng một repository với Codex, Claude Code, Gemini CLI hoặc công cụ khác.
+
+1. Bộ PSES Core V1.0 đã được tạo
+PSES Core V1.0
+
+Phase 1 – Foundation
+
+Đã tạo
+47 files
+ZIP khoảng 32 KB · Markdown và cấu hình văn bản · Không cần Docker
+
+Gói ZIP chứa toàn bộ cấu trúc và nội dung các file.
+
+Các thành phần đã có:
+
+Thành phần
+
+Số nhóm
+
+Governance policies
+
+8
+
+Project templates
+
+5 profile/nhóm
+
+Documentation templates
+
+7
+
+AI workflows
+
+7
+
+Quality gates
+
+4
+
+Tooling & Windows guides
+
+3
+
+Example Lam House POS
+
+1
+
+Core instructions & onboarding
+
+Đầy đủ
+
+Đây là bộ khởi đầu có nội dung thực tế, không phải một hệ thống đã được kiểm thử và chứng nhận hoàn chỉnh. Sau khi đưa vào GitHub, chúng ta sẽ dùng Codex kiểm tra và hoàn thiện những điểm cần thiết.
+
+2. Cài đặt lên GitHub bằng Windows
+Tôi khuyên sử dụng GitHub Desktop để không phải thao tác PowerShell.
+
+Getting Started with Git using GitHub Desktop | Tools for Reproducible Research
+Bước 1. Giải nén
+
+Tải ZIP ở trên.
+
+Giải nén vào ổ còn nhiều dung lượng, ví dụ:
+
+D:\AI-Projects\PSES-Core-V1.0\
+Không cần cài thêm phần mềm nào để đọc hoặc chỉnh sửa các file Markdown.
+
+Bước 2. Tạo GitHub repository
+
+Mở GitHub.
+
+Thiết lập:
+
+Thuộc tính
+
+Giá trị
+
+Repository name
+
+personal-software-standard
+
+Description
+
+Personal Software Engineering Standard
+
+Visibility
+
+Private
+
+Initialize README
+
+Không chọn
+
+Add .gitignore
+
+None
+
+License
+
+None
+
+Chọn Create repository.
+
+Lý do chọn Private: bộ tiêu chuẩn có thể chứa những quy trình và cấu hình nội bộ của bạn. Không có lý do gì phải công khai ngay.
+
+Bước 3. Đưa source lên GitHub
+
+Mở GitHub Desktop:
+
+File → Add Local Repository.
+
+Chọn thư mục PSES-Core-V1.0.
+
+Nếu chưa có Git repository, chọn tạo repository tại thư mục này.
+
+Commit message:
+
+chore: initialize PSES Core v1.0
+Chọn Commit to main.
+
+Chọn Publish repository.
+
+Chọn Private.
+
+Đến đây, PSES đã có bản lưu chính thức trên GitHub.
+
+3. Thiết lập và kiểm tra bằng Codex
+OpenAI launches Codex app for Windows on Microsoft Store
+Mở Codex và chọn Open Project, trỏ đến:
+
+D:\AI-Projects\PSES-Core-V1.0\
+Không cần tạo Docker container hay cài Ollama.
+
+Prompt kiểm tra đầu tiên
+Dùng prompt này trong Codex:
+
+You are auditing the PSES Core V1.0 repository.
+
+Read the complete repository, especially AGENTS.md and all governance policies.
+
+Your tasks:
+
+Verify the repository structure and completeness.
+
+Check consistency between all policies and templates.
+
+Identify contradictory, ambiguous, duplicated or missing rules.
+
+Check whether the standard is genuinely vendor-neutral and usable with different AI coding agents.
+
+Evaluate whether the Windows adoption guide is practical for a non-developer.
+
+Identify security, Git, data protection and production deployment gaps.
+
+Verify that the project profiles can be reused independently.
+
+Create a prioritized audit report.
+
+Constraints:
+
+READ-ONLY MODE.
+
+Do not modify or delete any files.
+
+Do not install dependencies.
+
+Do not execute deployment commands.
+
+Do not connect to external services.
+
+Do not introduce paid tools or services.
+
+Output:
+
+Executive summary.
+
+Critical issues.
+
+Recommended improvements.
+
+Phase 1 readiness assessment.
+
+Exact files that should be revised.
+
+Use Vietnamese in the report.
+
+Đừng yêu cầu Codex tự sửa ngay. Trước hết, bạn gửi tôi báo cáo kiểm toán để chúng ta thống nhất các chỉnh sửa.
+
+4. Sau khi PSES được đưa lên GitHub
+Cấu trúc vận hành mong muốn:
+
+PSES Core Repository
+
+Tiêu chuẩn trung tâm
+
+Lam House POS
+
+PSES + GAS profile
+
+Lam House Website
+
+PSES + Web profile
+
+AI Automation
+
+PSES + Automation
+
+Future Projects
+
+PSES + relevant profile
+
+Mỗi project có source và tài liệu riêng, cùng tuân thủ tiêu chuẩn chung.
+
+Lưu ý: bản V1.0 hiện là bộ template độc lập. Chưa có cơ chế tự động đồng bộ phiên bản PSES Core xuống tất cả project. Chúng ta sẽ thiết kế cơ chế đó ở giai đoạn tiếp theo thay vì tạo một phụ thuộc phức tạp ngay từ đầu.
+
+5. Những việc chưa làm trong Phase 1
+Hạng mục
+
+Trạng thái
+
+PSES Core repository files
+
+Đã tạo
+
+Governance & AI rules
+
+Đã tạo
+
+Project templates
+
+Đã tạo
+
+Documentation templates
+
+Đã tạo
+
+GitHub repository
+
+Bạn cần tạo
+
+Codex audit
+
+Chưa thực hiện
+
+Automated quality tooling
+
+Phase 3
+
+AI engineering integration
+
+Phase 4
+
+Việc tiếp theo: Hãy tải ZIP, đưa lên GitHub Private và chạy prompt kiểm toán bằng Codex. Gửi lại kết quả cho tôi.
+
+Tôi sẽ dựa trên báo cáo thực tế để chốt PSES Core V1.0 trước khi chuyển sang Phase 2 – xây dựng hệ thống template và quy trình khởi tạo dự án tự động.

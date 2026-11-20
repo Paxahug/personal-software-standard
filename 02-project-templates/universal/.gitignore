@@ -1,0 +1,43 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+private/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+
+# Dependencies and build output (adjust for the project's stack)
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+
+# Python
+__pycache__/
+.venv/
+venv/
+.pytest_cache/
+
+# Local databases and exports
+*.sqlite
+*.sqlite3
+*.db
+exports/
+customer-data/

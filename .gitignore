@@ -1,0 +1,23 @@
+# Local configuration, credentials, and project data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+private/
+exports/
+customer-data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Windows/editor metadata and temporary files
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.log
+tmp/
+temp/
